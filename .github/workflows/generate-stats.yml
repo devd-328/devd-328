@@ -17,7 +17,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=1a1b27&title_color=10b981&icon_color=34d399&text_color=38bdae
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=3A2145&title_color=F9CF6B&icon_color=F4A86A&text_color=FFF3D6&ring_color=F2B23A
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }} # STATS_TOKEN can read private repos
 
