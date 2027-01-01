@@ -48,7 +48,7 @@ Also Postgres, Selenium, Git and Postman.
 
 ```javascript
 const dev = {
-    contributing: "Social Summer of Code (SSoC) 2026",
+    recently: "Contributed to Social Summer of Code (SSoC) 2026",
     openTo: ["Remote roles", "Freelance projects"],
     goingDeeperOn: ["Serverless architecture", "AI integrations in production"],
     building: "End-to-end test coverage with Playwright on real projects",
@@ -59,7 +59,7 @@ const dev = {
 ## 👤 A Bit More About Me
 
 - 🎓 CS student @ SZABIST Karachi (2023–2027)
-- 🌍 Currently contributing to **Social Summer of Code (SSoC) 2026**
+- 🌍 Contributed to **Social Summer of Code (SSoC) 2026**
 - 🤝 Contributed merged PRs to open-source React/JS projects via GirlScript Summer of Code 2024
 - 🎤 Volunteered at and helped organize Slush'd Karachi, +92 Disrupt, CONNEX'25, and KHI'NEXT
 - 🏅 Google Cybersecurity Professional Certificate · Google AI Essentials Specialization
