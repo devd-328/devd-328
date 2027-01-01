@@ -38,7 +38,7 @@ Also Postgres, Selenium, Git and Postman.
 <p align="center">
   <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/stats.svg" alt="GitHub Stats" width="47.4%">
   <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/streak.svg" alt="GitHub Streak" width="50.2%">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=devd-328&layout=compact&langs_count=10&hide_border=true&bg_color=3A2145&title_color=F9CF6B&text_color=FFF3D6&card_width=840" alt="Top Languages" width="98.2%">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=devd-328&layout=compact&langs_count=6&hide_border=true&bg_color=3A2145&title_color=F9CF6B&text_color=FFF3D6&card_width=480" alt="Top Languages" width="98.2%">
 </p>
 
 ## 🌱 Right Now
