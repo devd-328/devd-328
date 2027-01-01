@@ -1,8 +1,8 @@
-<a href="https://devdas.tech"><img src="./profile/street.svg" alt="Pixel art: Dev and a street dog walk past shops, from Umerkot to a campfire by the sea in Karachi, as day turns to night" width="100%"></a>
+<a href="https://devdas-portfolio.vercel.app"><img src="./profile/street.svg" alt="Pixel art: Dev and a street dog walk past shops, from Umerkot to a campfire by the sea in Karachi, as day turns to night" width="100%"></a>
 
 Hey, I'm Dev Das, a full-stack developer in Karachi 🇵🇰. I take products from an empty repo to a live site: data models, auth, APIs and AI features. I'm open to remote work and freelance projects.
 
-**[Walk the whole street at devdas.tech](https://devdas.tech)**
+**[Walk the whole street on my portfolio](https://devdas-portfolio.vercel.app)**
 
 ## Shops on my street
 
@@ -14,7 +14,7 @@ Each shop is a project you can open.
   <a href="https://strydex-rose.vercel.app"><img src="./profile/shop-strydex.svg" alt="Strydex Robotics" width="32%"></a>
   <a href="https://allateefshinwari.vercel.app"><img src="./profile/shop-shinwari.svg" alt="Al Lateef Shinwari" width="32%"></a>
   <a href="https://mamasakocafe.vercel.app"><img src="./profile/shop-mamasako.svg" alt="Mamasako" width="32%"></a>
-  <a href="https://devdas.tech/projects"><img src="./profile/shop-all.svg" alt="All my projects" width="32%"></a>
+  <a href="https://devdas-portfolio.vercel.app/projects"><img src="./profile/shop-all.svg" alt="All my projects" width="32%"></a>
 </p>
 
 - **[ConnectSquare](https://connectsquare.me):** where Pakistani students find campus events and volunteering. Role-based access, admin approvals and secure sign-in. `Next.js` `Supabase`
@@ -66,11 +66,11 @@ const dev = {
 
 ## Say hello
 
-<a href="https://devdas.tech/contact"><img src="./profile/campfire.svg" alt="Dev drinking tea by a campfire while the dog sleeps. Contact me" width="100%"></a>
+<a href="https://devdas-portfolio.vercel.app/contact"><img src="./profile/campfire.svg" alt="Dev drinking tea by a campfire while the dog sleeps. Contact me" width="100%"></a>
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/devdas.tech-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devdas.tech)
+[![Website](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devdas-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-das-webdev/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/devdas.tech)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/devdas_tech)
