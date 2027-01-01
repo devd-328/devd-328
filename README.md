@@ -36,12 +36,9 @@ Also Postgres, Selenium, Git and Postman.
 <img src="./profile/city.svg" alt="My contributions in the last year, drawn as a city at night. Each building is a week, and busier weeks are taller" width="100%">
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/stats.svg" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=devd-328&layout=compact&langs_count=10&hide_border=true&bg_color=3A2145&title_color=F9CF6B&text_color=FFF3D6" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/streak.svg" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/stats.svg" alt="GitHub Stats" width="47.4%">
+  <img src="https://raw.githubusercontent.com/devd-328/devd-328/main/profile/streak.svg" alt="GitHub Streak" width="50.2%">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=devd-328&layout=compact&langs_count=10&hide_border=true&bg_color=3A2145&title_color=F9CF6B&text_color=FFF3D6&card_width=840" alt="Top Languages" width="98.2%">
 </p>
 
 ## 🌱 Right Now
